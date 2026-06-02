@@ -1,0 +1,9 @@
+kind: ExternalTriggerConfiguration
+externalTriggerSource:
+  kind: WorkflowExternalTrigger
+  flowId: 7a6992ce-3d5e-f111-a826-7c1e523d94de
+
+extensionData:
+  flowName: 1183c734-0386-b619-2a4d-2020cd6f5a28
+  flowUrl: /providers/Microsoft.ProcessSimple/environments/87dc5d27-edd2-e86a-8030-d7ce0a1cd1d1/flows/1183c734-0386-b619-2a4d-2020cd6f5a28
+  triggerConnectionType: SharePoint

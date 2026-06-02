@@ -1,0 +1,12 @@
+<botcomponent schemaname="edu_EduCoach.topic.EduCoach_vyWFXDQOMlURhPjjvZccG">
+  <category>Authoritative</category>
+  <componenttype>16</componenttype>
+  <description>This knowledge source provides information found in EduCoach SharePoint.</description>
+  <iscustomizable>0</iscustomizable>
+  <name>EduCoach</name>
+  <parentbotid>
+    <schemaname>edu_EduCoach</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

@@ -1,0 +1,12 @@
+<botcomponent schemaname="edu_EduCoach.ExternalTriggerComponent.NewcourseaddedinCourses.97eb91db-4c10-4ca7-ab53-c26e3d78e8d1">
+  <componenttype>17</componenttype>
+  <description>Trigger your agent with certain message upon event: When an item is created.</description>
+  <iconurl>https://static.powerapps.com/resource/ppcr/releases/v1.0.1813/1.0.1813.4743/sharepointonline/icon.png</iconurl>
+  <iscustomizable>0</iscustomizable>
+  <name>New course added in Courses</name>
+  <parentbotid>
+    <schemaname>edu_EduCoach</schemaname>
+  </parentbotid>
+  <statecode>0</statecode>
+  <statuscode>1</statuscode>
+</botcomponent>

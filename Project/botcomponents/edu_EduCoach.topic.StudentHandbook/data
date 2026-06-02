@@ -1,0 +1,6 @@
+kind: KnowledgeSourceConfiguration
+source:
+  kind: SharePointSearchSource
+  triggerCondition: true
+  site: https://nivytech.sharepoint.com/sites/EduCoach
+  additionalSearchTerms: student handbook, student-handbook.md, shared documents, guidance, advising, academic policy, enrollment policy, graduation guidance, student support, academic calendar, enrollment deadlines, add drop, withdrawal deadline, finals, grade release, general education, gen ed, graduation requirement credits, degree credit requirements

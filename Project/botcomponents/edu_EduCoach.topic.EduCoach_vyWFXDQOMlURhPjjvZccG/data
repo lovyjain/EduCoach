@@ -1,0 +1,6 @@
+kind: KnowledgeSourceConfiguration
+source:
+  kind: SharePointSearchSource
+  triggerCondition: true
+  site: https://nivytech.sharepoint.com/sites/EduCoach/Lists/Courses/AllItems.aspx
+  additionalSearchTerms: Courses list, Title, title, credits, prerequisites, degree_requirement, semester_offered

@@ -1,0 +1,8 @@
+<botcomponent_connectionreferenceset>
+  <botcomponent_connectionreference botcomponentid.schemaname="edu_EduCoach.action.Office365Outlook-SendanemailV2" connectionreferenceid.connectionreferencelogicalname="edu_EduCoach.shared_office365.fce6b6a55f7a4d90aa6f42dea20af0ef">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+  <botcomponent_connectionreference botcomponentid.schemaname="edu_EduCoach.topic.CheckPrerequisites.topic" connectionreferenceid.connectionreferencelogicalname="edu_EduCoach.shared_sharepointonline.bf2820bba98147698974601586093f98">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_connectionreference>
+</botcomponent_connectionreferenceset>

@@ -1,0 +1,77 @@
+{
+  "properties": {
+    "connectionReferences": {
+      "shared_sharepointonline": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "edu_EduCoach.shared_sharepointonline.bf2820bba98147698974601586093f98"
+        },
+        "api": {
+          "name": "shared_sharepointonline"
+        }
+      },
+      "shared_microsoftcopilotstudio": {
+        "runtimeSource": "embedded",
+        "connection": {
+          "connectionReferenceLogicalName": "edu_EduCoach.shared_microsoftcopilotstudio.4344a52a08774ef380c9a0d313978c2e"
+        },
+        "api": {
+          "name": "shared_microsoftcopilotstudio"
+        }
+      }
+    },
+    "definition": {
+      "$schema": "https://schema.management.azure.com/providers/Microsoft.Logic/schemas/2016-06-01/workflowdefinition.json#",
+      "contentVersion": "1.0.0.0",
+      "parameters": {
+        "$authentication": {
+          "defaultValue": {},
+          "type": "SecureObject"
+        },
+        "$connections": {
+          "defaultValue": {},
+          "type": "Object"
+        }
+      },
+      "triggers": {
+        "When_an_item_is_created": {
+          "recurrence": {
+            "interval": 1,
+            "frequency": "Minute"
+          },
+          "type": "OpenApiConnection",
+          "inputs": {
+            "parameters": {
+              "dataset": "https://nivytech.sharepoint.com/sites/EduCoach",
+              "table": "05f1ec63-6cc2-43f1-bba2-0b8fb2c78586"
+            },
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_sharepointonline",
+              "operationId": "GetOnNewItems",
+              "connectionName": "shared_sharepointonline"
+            }
+          }
+        }
+      },
+      "actions": {
+        "Sends_a_prompt_to_the_specified_copilot_for_processing": {
+          "runAfter": {},
+          "type": "OpenApiConnection",
+          "inputs": {
+            "parameters": {
+              "Copilot": "edu_EduCoach",
+              "body/message": "@{concat('WAITLIST_OPENED', decodeUriComponent('%0A'), 'COURSE_CODE: ', coalesce(first(triggerOutputs()?['body/value'])?['Title'], first(triggerOutputs()?['body/value'])?['title'], ''), decodeUriComponent('%0A'), 'COURSE_NAME: ', coalesce(first(triggerOutputs()?['body/value'])?['title'], first(triggerOutputs()?['body/value'])?['Title'], ''))}"
+            },
+            "host": {
+              "apiId": "/providers/Microsoft.PowerApps/apis/shared_microsoftcopilotstudio",
+              "operationId": "ExecuteCopilot",
+              "connectionName": "shared_microsoftcopilotstudio"
+            }
+          }
+        }
+      }
+    },
+    "templateName": null
+  },
+  "schemaVersion": "1.0.0.0"
+}

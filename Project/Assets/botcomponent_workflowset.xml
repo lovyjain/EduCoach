@@ -1,0 +1,5 @@
+<botcomponent_workflowset>
+  <botcomponent_workflow botcomponentid.schemaname="edu_EduCoach.ExternalTriggerComponent.NewcourseaddedinCourses.97eb91db-4c10-4ca7-ab53-c26e3d78e8d1" workflowid.workflowid="7a6992ce-3d5e-f111-a826-7c1e523d94de">
+    <iscustomizable>1</iscustomizable>
+  </botcomponent_workflow>
+</botcomponent_workflowset>
